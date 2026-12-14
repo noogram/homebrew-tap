@@ -19,28 +19,28 @@
 class Cosmon < Formula
   desc "Stateless CLI giving AI coding agents identity, lifecycle, and crash-recovery"
   homepage "https://github.com/noogram/cosmon"
-  version "0.11.0"
+  version "0.12.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/noogram/cosmon/releases/download/v0.11.0/cosmon-0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f86f9c4303c9e3dea98b04052f97459cf099c24352beccc6fe82593edf494cbb"
+      url "https://github.com/noogram/cosmon/releases/download/v0.12.0/cosmon-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7a2bb51bac7c23dd5656b61cd93a44180f86c0ffa265b5f8fb25d8c6cf048e2a"
     end
     on_intel do
-      url "https://github.com/noogram/cosmon/releases/download/v0.11.0/cosmon-0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ed8e02523fc1de09543452935567b3ea1bff2dfec840c108b0695dbf62622e3d"
+      url "https://github.com/noogram/cosmon/releases/download/v0.12.0/cosmon-0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "671153c20e0ba81fb966b43bd8ecabe3b46b8eb7582b23bd8cf205738d578180"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/noogram/cosmon/releases/download/v0.11.0/cosmon-0.11.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c7b0ae300c447f2f265e0b0f01545318d57b7f8181bcde69f76a0e85ddfc3763"
+      url "https://github.com/noogram/cosmon/releases/download/v0.12.0/cosmon-0.12.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "eb45136500dade3d137bdcaecedf1cd2756f2f155534424a21296dd12c4bd5c5"
     end
     on_intel do
-      url "https://github.com/noogram/cosmon/releases/download/v0.11.0/cosmon-0.11.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "af64efba7ea97f25075451314c08048e1efc13bc8826fc151090bf2ec73a867c"
+      url "https://github.com/noogram/cosmon/releases/download/v0.12.0/cosmon-0.12.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8ad5ce8cd6592b9d535ca6d6c9cbb2ebc2e67ac60ba2113853016b70e1d5d275"
     end
   end
 
